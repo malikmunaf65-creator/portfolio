@@ -285,7 +285,7 @@
     try {
       const attachments = await prepareFiles(files);
 
-      setStatus("UM is analysing your request...");
+      setStatus("DOOM is analysing your request...");
 
       const response = await fetch(ENDPOINT, {
         method: "POST",
@@ -481,21 +481,23 @@
     `;
     document.head.appendChild(style);
 
+    // DOOM launcher with message icon
     const launcher = document.createElement("button");
     launcher.id = "munaf-chat-launcher";
     launcher.type = "button";
-    launcher.setAttribute("aria-label", "Open UM AI Assistant");
-    launcher.innerHTML = "☏";
+    launcher.setAttribute("aria-label", "Open DOOM AI Assistant");
+    launcher.innerHTML = "💬";
 
+    // DOOM chatbot panel
     const panel = document.createElement("section");
     panel.id = "munaf-chat-panel";
-    panel.setAttribute("aria-label", "UM AI Assistant");
+    panel.setAttribute("aria-label", "DOOM AI Assistant");
 
     panel.innerHTML = `
       <div class="munaf-chat-head">
         <div class="munaf-chat-mark">M</div>
         <div class="munaf-chat-headcopy">
-          <div class="munaf-chat-title">UM — AI Assistant</div>
+          <div class="munaf-chat-title">DOOM — AI Assistant</div>
           <div class="munaf-chat-status">Here to help</div>
         </div>
         <button class="munaf-chat-close" id="munaf-chat-close" type="button">×</button>
@@ -527,7 +529,7 @@
           accept=".pdf,.docx,.txt,.csv,.xlsx,.png,.jpg,.jpeg,.webp,.gif">
       </div>
 
-      <div class="munaf-chat-foot">AI ASSISTANT · MUNAF MALIK</div>
+      <div class="munaf-chat-foot">DOOM AI ASSISTANT · MUNAF MALIK</div>
     `;
 
     document.body.append(launcher, panel);
