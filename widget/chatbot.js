@@ -58,13 +58,7 @@
 
     <div class="munaf-chat-messages" aria-live="polite">
       <div class="munaf-chat-message bot">
-        Hey! 👋 I'm UM, Munaf's AI assistant.
-
-        Ask me about his projects, services, skills,
-        research or collaboration opportunities.
-
-        You can also upload documents, share screenshots
-        or speak to me using the microphone.
+        Hey! 👋 I am DOOM 🦹🏻‍♂️, Munaf's AI Assistant.
       </div>
     </div>
 
