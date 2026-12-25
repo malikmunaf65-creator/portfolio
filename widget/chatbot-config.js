@@ -1,5 +1,6 @@
+
 window.MUNAF_CHATBOT_CONFIG = {
-  endpoint: "https://autumn-cell-2e35.YOUR-CLOUDFLARE-SUBDOMAIN.workers.dev",
+  endpoint: "https://autumn-cell-2e35.malikmunaf65.workers.dev",
   assistantName: "UM — AI Assistant",
   ownerName: "Munaf Malik"
 };
