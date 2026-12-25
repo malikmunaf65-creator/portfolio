@@ -486,8 +486,24 @@
     launcher.id = "munaf-chat-launcher";
     launcher.type = "button";
     launcher.setAttribute("aria-label", "Open DOOM AI Assistant");
-    launcher.innerHTML = "💬";
-
+   launcher.innerHTML = `
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="34"
+    height="34"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="#111111"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    aria-hidden="true"
+  >
+    <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-3.6A8.5 8.5 0 1 1 21 11.5Z"/>
+    <path d="M8 10h8"/>
+    <path d="M8 14h5"/>
+  </svg>
+`;
     // DOOM chatbot panel
     const panel = document.createElement("section");
     panel.id = "munaf-chat-panel";
